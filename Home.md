@@ -15,5 +15,5 @@ different time steps and different data allocation strategies.
 
 # Examples
 
-* Please find examples of MUSIC isage in the examples directory of the MUSIC distribution.
+* Please find examples of MUSIC usage in the examples directory of the MUSIC distribution.
 * NEST users can find examples of how to use MUSIC with NEST in the directory examples/nest/music in the NEST distribution.
