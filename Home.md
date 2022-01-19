@@ -17,3 +17,9 @@ different time steps and different data allocation strategies.
 
 * Please find examples of MUSIC usage in the examples directory of the MUSIC distribution.
 * NEST users can find examples of how to use MUSIC with NEST in the directory examples/nest/music in the NEST distribution.
+
+# Acknowledgements
+
+This project has received funding from INCF and the European Union’s Horizon 2020
+Framework Programme for Research and Innovation under Specific Grant Agreement
+720270 (HBP SGA1) 785907 (HBP SGA2) and 945539 (HBP SGA3).
